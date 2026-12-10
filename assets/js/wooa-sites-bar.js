@@ -241,3 +241,4 @@
     else document.body.prepend(bar);
   }
 })();
+/* wooa-near */;(function(){if(window.__wooaNear)return;window.__wooaNear=1;var s=document.createElement('script');s.src='https://wooatown.wooahouse.com/near/near.js';s.defer=true;document.head.appendChild(s);})();
